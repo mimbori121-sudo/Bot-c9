@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "C9_BOT!",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.site",
-    "port": 25565,
-    "version": "1.20.1",
+    "ip": "onlyc9mc.aternos.me",
+    "port": 56734,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
